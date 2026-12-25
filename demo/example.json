@@ -1,0 +1,35 @@
+{
+  "input": [
+    "All",
+    200
+  ],
+  "output": {
+    "rejected": 1,
+    "rows": [
+      {
+        "path": "/solar",
+        "requests": 3,
+        "errors": 0,
+        "slow": 1,
+        "total": 533,
+        "average": 177.66666666666666
+      },
+      {
+        "path": "/api",
+        "requests": 3,
+        "errors": 2,
+        "slow": 3,
+        "total": 1432,
+        "average": 477.3333333333333
+      },
+      {
+        "path": "/static",
+        "requests": 1,
+        "errors": 1,
+        "slow": 0,
+        "total": 16,
+        "average": 16
+      }
+    ]
+  }
+}

@@ -1,5 +1,24 @@
 # Apache Spark Batch Processing for Log Analytics
 
+**[Run the interactive demo ↗](https://myriamlmiii.github.io/myriamlmiii/#logs)** · [Experiment index](https://github.com/myriamlmiii/myriamlmiii/blob/main/PROJECTS.md)
+
+Which endpoint accounts for slow requests? Parse a short fixture of HTTP requests. Discard malformed records, filter by status and group latency by path. Download the run to inspect counts and means.
+
+### Run the example locally
+
+I built this standalone JavaScript example to make the project easy to try. It runs on Node.js 20 or newer with no packages, sign-in or external services. The browser and command line use the same calculation.
+
+```sh
+node demo/logs.js '["All", 200]'
+node --test demo/logs.test.cjs
+```
+
+[Implementation](demo/logs.js) · [Tests](demo/logs.test.cjs) · [Example input and output](demo/example.json)
+
+**Original project stack** · Apache Spark · Python · Scala
+
+---
+
 A comprehensive batch processing implementation using Apache Spark with both PySpark and Scala, featuring RDD transformations, DataFrame operations, and HDFS integration for analyzing web server logs at scale.
 
 ## 🎯 Project Overview
